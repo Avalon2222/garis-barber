@@ -34,7 +34,7 @@ export const REMINDER_STATE: Record<Reminder["state"], Text> = {
 };
 
 export function useOrigin(): string {
-  const [origin, setOrigin] = useState("https://garis-barber.vercel.app");
+  const [origin, setOrigin] = useState("https://garis.adfastones.com");
   useEffect(() => setOrigin(window.location.origin), []);
   return origin;
 }

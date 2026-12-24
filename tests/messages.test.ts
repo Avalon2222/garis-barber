@@ -22,7 +22,7 @@ const base: Booking = {
   source: "online",
   createdAt: "2026-12-26T01:00:00.000Z", // Sat 08:00 WIB
 };
-const origin = "https://garis-barber.vercel.app";
+const origin = "https://garis.adfastones.com";
 
 test("phone numbers: common inputs normalise to 62…", () => {
   assert.equal(normalizePhone("0812-5550-1234"), "6281255501234");
