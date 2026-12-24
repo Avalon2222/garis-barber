@@ -29,7 +29,7 @@ export const shop = {
   dayBeforeReminderAt: "19:00",
   /** Guests can reschedule or cancel up to this long before the appointment. */
   changeCutoffMin: 120,
-  agencyUrl: "https://adfa-stones.vercel.app/?ref=garis-barber",
+  agencyUrl: "https://adfastones.com/?ref=garis-barber",
 } as const;
 
 export const policies: { title: Text; body: Text }[] = [
