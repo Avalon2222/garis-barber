@@ -48,7 +48,7 @@ export const viewport: Viewport = { themeColor: "#f3eee6", width: "device-width"
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="id" className={`${sans.variable} ${display.variable} ${serif.variable}`}>
+    <html lang="id" data-scroll-behavior="smooth" className={`${sans.variable} ${display.variable} ${serif.variable}`}>
       <body>
         <LangProvider>
           <a className="skip" href="#main">

@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
+import type { MouseEvent } from "react";
 import { shop } from "@/data/shop";
 import { useLang } from "./LangProvider";
 import { Wordmark } from "./Logo";
@@ -50,6 +51,15 @@ export function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
+  // Link ke halaman yang sama tidak selalu menggulir sampai atas, jadi digulir sendiri.
+  const goHome = (event: MouseEvent<HTMLAnchorElement>) => {
+    setOpen(false);
+    if (pathname !== "/" || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (window.location.hash) window.history.replaceState(null, "", window.location.pathname + window.location.search);
+    window.scrollTo({ top: 0 });
+  };
+
   const links = [
     { href: "/#layanan", label: t({ id: "Layanan", en: "Services" }) },
     { href: "/#barber", label: t({ id: "Barber", en: "Barbers" }) },
@@ -61,7 +71,7 @@ export function Header() {
   return (
     <header className={`site-header${scrolled ? " is-scrolled" : ""}${open ? " is-open" : ""}`}>
       <div className="wrap header-row">
-        <Link href="/" className="brand" aria-label={`${shop.name}, ${t({ id: "beranda", en: "home" })}`}>
+        <Link href="/" className="brand" aria-label={`${shop.name}, ${t({ id: "beranda", en: "home" })}`} onClick={goHome}>
           <Wordmark />
         </Link>
         <nav className="nav" aria-label={t({ id: "Navigasi utama", en: "Main navigation" })}>
