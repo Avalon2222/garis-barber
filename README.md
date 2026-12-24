@@ -4,7 +4,7 @@
 
 Website booking untuk UMKM jasa, dicontohkan lewat sebuah barbershop di Kemang. Tamu memilih layanan, barber, dan jam yang benar-benar masih kosong, lalu menerima konfirmasi dan pengingat lewat WhatsApp. Pemilik melihat semua jadwal, okupansi kursi, dan antrean pengingat dalam satu dashboard.
 
-**Demo live: https://garis-barber.vercel.app**
+**Demo live: https://garis.adfastones.com**
 
 ![Beranda Garis Barber Co.: judul besar "Potong rapi. Tanpa antre." dan kartu kursi kosong berikutnya](docs/screenshots/01_home.png)
 

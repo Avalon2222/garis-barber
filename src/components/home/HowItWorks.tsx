@@ -25,7 +25,7 @@ const SAMPLE: Booking = {
 
 export function HowItWorks() {
   const { lang, t } = useLang();
-  const [origin, setOrigin] = useState("https://garis-barber.vercel.app");
+  const [origin, setOrigin] = useState("https://garis.adfastones.com");
   useEffect(() => setOrigin(window.location.origin), []);
 
   const steps = [
