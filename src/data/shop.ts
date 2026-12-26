@@ -10,8 +10,8 @@ export const shop = {
   area: "Kemang",
   city: "Jakarta Selatan",
   address: "Jl. Bangka Raya No. 27, Kemang, Jakarta Selatan",
-  /** Clearly fake number from the 555 range, shown for the look only. */
-  phoneDisplay: "0812-5550-2701",
+  /** A placeholder, shown for the look only. Indonesia has no range reserved for made-up numbers, so the digits are zeros and reach nobody. */
+  phoneDisplay: "0812-0000-0000",
   utcOffsetHours: 7,
   timezoneLabel: "WIB",
   /** Opening hours, the same every day. */
