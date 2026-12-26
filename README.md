@@ -113,4 +113,4 @@ Next.js 16 (App Router), React 19, TypeScript, CSS biasa tanpa framework, font s
 
 ## Lisensi
 
-MIT. Lihat [LICENSE](LICENSE).
+Hak cipta dilindungi, bukan open source. Lihat [LICENSE](LICENSE).
